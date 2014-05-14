@@ -6,9 +6,9 @@ See: [README.md](https://raw.githubusercontent.com/barrydegraaff/pgp-zimlet/mast
 
 # Dev read-me:
 
-git clone this project then copy paste the source files to /opt/zimbra.zimlets-deployed/_dev/tk_barrydegraaff_zimbra_openpgp/
+git clone this project then copy paste the source files from pgp-zimlet/test/tk_barrydegraaff_zimbra_openpgp/ to /opt/zimbra.zimlets-deployed/_dev/tk_barrydegraaff_zimbra_openpgp/
 
-The zip file contains files that have '_dev/' removed from them, so you cannot unzip en paste to _dev.
+The zip file (pgp-zimlet/test/tk_barrydegraaff_zimbra_openpgp/tk_barrydegraaff_zimbra_openpgp.zip) contains files that have '_dev/' removed from them, so you cannot unzip en paste to _dev.
 
 OpenPGP.js
 We use a non-minified version that is build from source using dist/openpgp.js:
