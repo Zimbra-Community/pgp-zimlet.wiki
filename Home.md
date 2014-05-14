@@ -1,6 +1,6 @@
 # Sysadm read-me:
 
-README.md in https://raw.githubusercontent.com/barrydegraaff/pgp-zimlet/master/README.md[https://raw.githubusercontent.com/barrydegraaff/pgp-zimlet/master/README.md]
+README.md in [README.md](https://raw.githubusercontent.com/barrydegraaff/pgp-zimlet/master/README.md)
 
 ***
 
