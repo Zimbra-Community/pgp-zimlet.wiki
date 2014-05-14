@@ -1,8 +1,10 @@
-Sysadm read-me:
+# Sysadm read-me:
 
 README.md in https://raw.githubusercontent.com/barrydegraaff/pgp-zimlet/master/README.md[https://raw.githubusercontent.com/barrydegraaff/pgp-zimlet/master/README.md]
 
-Dev read-me:
+***
+
+# Dev read-me:
 
 git clone this project then copy paste the source files to /opt/zimbra.zimlets-deployed/_dev/tk_barrydegraaff_zimbra_openpgp/
 
