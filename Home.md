@@ -15,3 +15,13 @@ We use a non-minified version that is build from source using dist/openpgp.js:
 
 To build new version:
 npm install && npm test
+
+# How-to set-up development environment:
+su zimbra
+zmzimletctl undeploy tk_barrydegraaff_zimbra_openpgp
+cd /tmp
+rm pgp-zimlet -Rf
+git clone https://github.com/barrydegraaff/pgp-zimlet
+
+mkdir $ZIMBRA_HOME/zimlets-deployed/_dev 
+mv /tmp/pgp-zimlet/tk_barrydegraaff_zimbra_openpgp $ZIMBRA_HOME/zimlets-deployed/dev/
