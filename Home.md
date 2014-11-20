@@ -27,6 +27,6 @@ rm pgp-zimlet -Rf
 
 git clone https://github.com/barrydegraaff/pgp-zimlet
 
-mkdir $ZIMBRA_HOME/zimlets-deployed/_dev 
+mkdir $HOME/zimlets-deployed/_dev 
 
 mv /tmp/pgp-zimlet/tk_barrydegraaff_zimbra_openpgp $ZIMBRA_HOME/zimlets-deployed/dev/
