@@ -29,4 +29,4 @@ git clone https://github.com/barrydegraaff/pgp-zimlet
 
 mkdir $HOME/zimlets-deployed/_dev 
 
-mv /tmp/pgp-zimlet/tk_barrydegraaff_zimbra_openpgp $ZIMBRA_HOME/zimlets-deployed/dev/
+mv /tmp/pgp-zimlet/tk_barrydegraaff_zimbra_openpgp $HOME/zimlets-deployed/dev/
