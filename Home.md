@@ -34,4 +34,4 @@ npm install && npm test
 # Pre-build binaries
 Pre-build binaries are put in the binaries Github: https://github.com/barrydegraaff/pgp-zimlet-binaries
 
-The pre-build zip binaries contain all the files needed to run the Zimlet (no documentation videos and test files). Also pay attention that script files in the zip have '_dev/' removed from url's, so you cannot unzip en paste these pre-build zip binaries back to _dev environment.
+The pre-build zip binaries contain all the files needed to run the Zimlet (no documentation videos and test files). Also pay attention that script files in the zip have '_dev/' removed from url's, so you cannot unzip and paste these pre-build zip binaries back to _dev environment.
