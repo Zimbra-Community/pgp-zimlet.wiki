@@ -9,19 +9,17 @@ See: [README.md](https://raw.githubusercontent.com/barrydegraaff/pgp-zimlet/mast
 # How-to set-up development environment:
 Please use _dev environment when developing so I can accept your pull request, further reading here: http://wiki.zimbra.com/wiki/Zimlet_Developers_Guide:Dev_Environment_Setup#Zimlet_Development_Directory
 
-su zimbra
+First make sure to undeploy OpenPGP Zimlet if you installed it before using zmzimletctl:
 
-zmzimletctl undeploy tk_barrydegraaff_zimbra_openpgp
+      su zimbra
+      zmzimletctl undeploy tk_barrydegraaff_zimbra_openpgp
 
-cd /tmp
-
-rm pgp-zimlet -Rf
-
-git clone https://github.com/barrydegraaff/pgp-zimlet
-
-mkdir $HOME/zimlets-deployed/_dev 
-
-mv /tmp/pgp-zimlet/tk_barrydegraaff_zimbra_openpgp $HOME/zimlets-deployed/_dev/
+Then as root:
+      cd /tmp
+      rm pgp-zimlet -Rf
+      git clone https://github.com/barrydegraaff/pgp-zimlet
+      cd pgp-zimlet
+      ./install-dev.sh
 
 
 # Building OpenPGP.js
