@@ -15,6 +15,7 @@ First make sure to undeploy OpenPGP Zimlet if you installed it before using zmzi
       zmzimletctl undeploy tk_barrydegraaff_zimbra_openpgp
 
 Then as root:
+
       cd /tmp
       rm pgp-zimlet -Rf
       git clone https://github.com/barrydegraaff/pgp-zimlet
