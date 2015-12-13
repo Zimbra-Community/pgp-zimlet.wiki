@@ -1,0 +1,12 @@
+Get a copy of the source and run build.sh:
+
+      [root@myzimbra ~]# yum install -y git 
+      [root@myzimbra ~]# apt-get -y install git
+      [root@myzimbra ~]# cd ~
+      [root@myzimbra ~]# rm pgp-zimlet -Rf
+      [root@myzimbra ~]# git clone https://github.com/Zimbra-Community/pgp-zimlet
+      [root@myzimbra ~]# cd pgp-zimlet
+      [root@myzimbra pgp-zimlet]# git checkout 1.8.3
+      [root@myzimbra pgp-zimlet]#./build.sh 1.8.3
+      
+Where 1.8.3 is the version number you are building.
