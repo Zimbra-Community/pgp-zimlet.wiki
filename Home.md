@@ -17,17 +17,12 @@ npm install && npm test
 
 If you created the Key-pair with the Zimlet (which you have to do coz the one created with gpg did not work)
 
-save your private key in a file and
-
-gpg --imort file....
-
-copy pub-key also in a file and
-
- gpg --allow-non-selfsigned-uid --import file...
-
-than sign your own key and maybe make him primary and finally upload it to a key server.
-
-adjust add setings with gpg --edit-key <id>
+   save your private key in a file and
+   gpg --imort file....
+   copy pub-key also in a file and
+   gpg --allow-non-selfsigned-uid --import file...
+   than sign your own key and maybe make him primary and finally upload it to a key server.
+   adjust add setings with gpg --edit-key <id>
 
 
 
