@@ -1,11 +1,3 @@
-# Sysadm read-me:
-
-See: [README.md](https://raw.githubusercontent.com/barrydegraaff/pgp-zimlet/master/README.md)
-
-***
-
-# Dev read-me:
-
 # Building OpenPGP.js
 We use a non-minified version that is build from source using dist/openpgp.js this is done so we can track changes of OpenPGP.js in our own Github and avoid issues with Zimbra Javascript optimizer:
 
