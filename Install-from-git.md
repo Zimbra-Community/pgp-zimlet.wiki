@@ -17,4 +17,6 @@ Or install via zmzimletctl deploy, or install via the repository with deb/rpm pa
     [root@myzimbra pgp-zimlet]# su zimbra
     [zimbra@myzimbra pgp-zimlet] zmprov mc default zimbraPrefZimletTreeOpen TRUE
     [zimbra@myzimbra pgp-zimlet] zmmailboxdctl restart
+
+Where 2.3.3 is the version number you are building.
     
