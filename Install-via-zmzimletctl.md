@@ -1,5 +1,6 @@
 Get a copy of the source and run build.sh:
 
+      [root@myzimbra ~]# rm -Rf /opt/zimbra/zimlets-deployed/_dev/tk_barrydegraaff_zimbra_openpgp/
       [root@myzimbra ~]# yum install -y git 
       [root@myzimbra ~]# apt-get -y install git
       [root@myzimbra ~]# cd ~
