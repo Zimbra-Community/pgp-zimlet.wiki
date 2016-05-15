@@ -10,3 +10,6 @@ Get a copy of the source and run build.sh:
       [root@myzimbra pgp-zimlet]#./build.sh 1.8.3
       
 Where 1.8.3 is the version number you are building.
+
+[zimbra@myzimbra pgp-zimlet] zmzimletctl deploy /tmp/tk_barrydegraaff_zimbra_openpgp.zip
+[zimbra@myzimbra pgp-zimlet] zmmailboxdctl restart
