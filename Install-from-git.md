@@ -1,6 +1,3 @@
-
-## Install from git
-
 This was the recommended install method for versions up to 2.3.3. When running in _dev from version 2.3.4 and above, only the English language is available. If you need support for other languages, you must run the client in development mode (for testing) append ?dev=1 in your browser.
 
 Or install via zmzimletctl deploy, or install via the repository with deb/rpm package. 
