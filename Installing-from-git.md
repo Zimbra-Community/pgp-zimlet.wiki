@@ -19,5 +19,5 @@ Or install via zmzimletctl deploy, or install via the repository with deb/rpm pa
     [root@myzimbra pgp-zimlet]# ./install-dev.sh
     [root@myzimbra pgp-zimlet]# su zimbra
     [zimbra@myzimbra pgp-zimlet] zmprov mc default zimbraPrefZimletTreeOpen TRUE
-    [zimbra@myzimbra pgp-zimlet] zmcontrol restart
+    [zimbra@myzimbra pgp-zimlet] zmmailboxdctl restart
     
