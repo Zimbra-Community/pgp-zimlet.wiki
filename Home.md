@@ -1,20 +1,36 @@
-# Building OpenPGP.js
-We use a non-minified version that is build from source using dist/openpgp.js this is done so we can track changes of OpenPGP.js in our own Github and avoid issues with Zimbra Javascript optimizer:
+# Feature list
 
-To build new version (you should not need to do this):
-npm install && npm test
+Below is the list of supported features for Zimbra OpenPGP Zimlet. The list has been updated for version 2.3.9.
+## Sending messages
+- Inline-PGP encrypted messages with full UTF-8 support in text/plain format
+- Inline-PGP clear signed messages with full UTF-8 support in text/plain format
+- Inline-PGP encrypted attachments
 
+## Receiving messages
+- Inline-PGP encrypted messages with full UTF-8 support in text/plain format
+- Inline-PGP clear signed messages with full UTF-8 support in text/plain format
+- Inline-PGP encrypted attachments
+- PGP/MIME messages with up to 1 nested multipart/mixed part
+- PGP/MIME messages with body parts text/plain
+- PGP/MIME messages with body parts text/html will be converted to text
+- PGP/MIME messages with parts that use transfer encoding base64 and quoted-printable and charset UTF-8
+- PGP/MIME encrypted attachments
 
-# GPG-CLI Integration:
+This Zimlet does **not** support verifying detached signatures from PGP/MIME signed (but not encrypted) messages. Any additional body parts will be treated as text/plain.
 
-If you created the Key-pair with the Zimlet (which you have to do coz the one created with gpg did not work)
+## Storing Public Keys
+- Up to 30 keys can be stored in the Zimbra LDAP with a maximum length of 51000 chars
+- An unlimited amount of keys can be stored in the users address book (contacts) in the notes field
 
-    save your private key in a file and
-    gpg --imort file....
-    copy pub-key also in a file and
-    gpg --allow-non-selfsigned-uid --import file...
-    than sign your own key and maybe make him primary and finally upload it to a key server.
-    adjust add setings with gpg --edit-key <id>
+## Importing Public Keys
+- Via (admin configurable) keyserver lookup
+- From a plain/text email message that contain an ASCII PGP Public Key Block
+- From attachments of type application/pgp-keys in ASCII format (.asc)
+- From PGP/MIME encrypted attachments that contain an ASCII PGP Public Key Block
 
+## Storing Private Key (optional)
+- In the browsers local storage with aditional AES-256 encryption, the AES decrypt password is stored on the server
 
-
+## Storing Passphrase
+- Encoded in the Zimbra server LDAP or
+- In the browsers local storage with aditional AES-256 encryption, the AES decrypt password is stored on the server
