@@ -26,6 +26,7 @@ This Zimlet does **not** support verifying detached signatures from PGP/MIME sig
 - From a plain/text email message that contain an ASCII PGP Public Key Block
 - From attachments of type application/pgp-keys in ASCII format (.asc)
 - From PGP/MIME encrypted attachments that contain an ASCII PGP Public Key Block
+- From Thunderbird/Enigmail see [Exporting public keys from Enigmail to Zimbra](http://barrydegraaff.github.io/help/#thunderbird-enigmail-export)
 
 ## Storing Private Key (optional)
 - In the browsers local storage with aditional AES-256 encryption, the AES decrypt password is stored on the server
