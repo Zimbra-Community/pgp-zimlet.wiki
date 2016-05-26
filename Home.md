@@ -10,7 +10,6 @@ Below is the list of supported features for Zimbra OpenPGP Zimlet. The list has 
 - Inline-PGP encrypted messages with full UTF-8 support in text/plain format
 - Inline-PGP clear signed messages with full UTF-8 support in text/plain format
 - Inline-PGP encrypted attachments
-- PGP/MIME messages with up to 1 nested multipart/mixed part
 - PGP/MIME messages with body parts text/plain
 - PGP/MIME messages with body parts text/html will be converted to text
 - PGP/MIME messages with parts that use transfer encoding base64 and quoted-printable and charset UTF-8
