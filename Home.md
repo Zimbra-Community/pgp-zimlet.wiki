@@ -1,6 +1,6 @@
 # Feature list
 
-Below is the list of supported features for Zimbra OpenPGP Zimlet. The list has been updated for version 2.3.9.
+Below is the list of supported features for Zimbra OpenPGP Zimlet. The list has been updated for version 2.4.0.
 ## Sending messages
 - Inline-PGP encrypted messages with full UTF-8 support in text/plain format
 - Inline-PGP clear signed messages with full UTF-8 support in text/plain format
