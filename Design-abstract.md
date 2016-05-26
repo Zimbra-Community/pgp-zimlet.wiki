@@ -31,7 +31,7 @@ Example REST API call URL construction:
       "/home/" + AjxStringUtil.urlComponentEncode(appCtxt.getActiveAccount().name) + "/message.txt?fmt=txt"+part+"&id="+ msg.id;
 
 ## PGP/MIME
-As Zimbra cannot decrypt PGP content, a PGP/MIME message that is decrypted by the Zimlet, still needs MIME parsing. This Zimlet does not include a full MIME implementation. The reasons behind this is that right now there is no suitable library we can include to take care of this. However this Zimlet includes a rudimentary regular expressions based MIME parser and libraries to deal with utf-8 and quoted-printable decoding.
+As Zimbra cannot decrypt PGP content, a PGP/MIME message that is decrypted by the Zimlet, still needs MIME parsing. This Zimlet does include the MIME implementation from [emailJS](https://www.npmjs.com/package/mimeparser).
 
 Please see https://github.com/Zimbra-Community/pgp-zimlet/wiki for the complete feature list.
 
