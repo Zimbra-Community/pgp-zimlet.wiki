@@ -16,4 +16,6 @@ If you created the Key-pair with the Zimlet (which you have to do coz the one cr
     than sign your own key and maybe make him primary and finally upload it to a key server.
     adjust add setings with gpg --edit-key <id>
 
+# Create distribution lists with active pgp-zimlet users
 
+    zmprov cddl pgp-zimlet-users@domain.com memberURL 'ldap:///??sub?(&(objectClass=zimbraAccount)(zimbraAccountStatus=active)(zimbraZimletUserProperties=tk_barrydegraaff_zimbra_openpgp:zimbra_openpgp_options*))' zimbraIsACLGroup FALSE
