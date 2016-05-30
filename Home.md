@@ -20,6 +20,7 @@ This Zimlet does **not** support verifying detached signatures from PGP/MIME sig
 ## Storing Public Keys
 - Up to 30 keys can be stored in the Zimbra LDAP with a maximum length of 51000 chars
 - An unlimited amount of keys can be stored in the users address book (contacts) in the notes field
+- Via administrator managed [Global-Keystore](https://github.com/Zimbra-Community/pgp-zimlet/wiki/Global-Keystore)
 
 ## Importing Public Keys
 - Via (admin configurable) keyserver lookup
