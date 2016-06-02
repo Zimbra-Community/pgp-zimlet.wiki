@@ -22,6 +22,8 @@ To start using multiple private keys, you must first export them into a single a
 
 Open the Key Management window, select the keys you want, and click File -> `Export Keys to File` and click `Export Secret Keys`. This will give you an .asc file that you can open using a text editor.
 
+### Configure the Zimlet
+
 You can copy/paste the single PGP PRIVATE KEY BLOCK into Zimbra OpenPGP Zimlet -> Manage Keys -> Private Key.
 
 Please make sure to put the keys in correct order, as only the first one is used by default by the Zimlet.
