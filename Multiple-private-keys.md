@@ -18,6 +18,10 @@ Via the command line:
     gpg2 --armor --export-secret-keys 933E1A2C EB2105A8 
        -----BEGIN PGP PRIVATE KEY BLOCK-----
 
+Via Thunderbird/Enigmail:
+
+Open the Key Management window, select the keys you want, and click File -> `Export Keys to File` and click `Export Secret Keys`. This will give you an .asc file that you can open using a text editor.
+
 You can copy/paste the single PGP PRIVATE KEY BLOCK into Zimbra OpenPGP Zimlet -> Manage Keys -> Private Key.
 
 Please make sure to put the keys in correct order, as only the first one is used by default by the Zimlet.
