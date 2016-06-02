@@ -4,7 +4,7 @@ Please note that the implementation of multiple private keys is less completed, 
 
 To start using multiple private keys, you must first export them into a single armored block AND **all private keys need to have the same password**.
 
-## Via the command line
+### Via the command line
 
     gpg2 --list-secret-keys
       sec   rsa1024/933E1A2C 2016-06-02 [SC]
@@ -18,7 +18,7 @@ To start using multiple private keys, you must first export them into a single a
     gpg2 --armor --export-secret-keys 933E1A2C EB2105A8 
        -----BEGIN PGP PRIVATE KEY BLOCK-----
 
-## Via Thunderbird/Enigmail
+### Via Thunderbird/Enigmail
 
 Open the Key Management window, select the keys you want, and click File -> `Export Keys to File` and click `Export Secret Keys`. This will give you an .asc file that you can open using a text editor.
 
