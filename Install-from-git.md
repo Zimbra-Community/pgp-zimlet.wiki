@@ -11,7 +11,7 @@ Or install via zmzimletctl deploy, or install via the repository with deb/rpm pa
     [root@myzimbra ~]# rm pgp-zimlet -Rf
     [root@myzimbra ~]# git clone https://github.com/Zimbra-Community/pgp-zimlet
     [root@myzimbra ~]# cd pgp-zimlet
-    [root@myzimbra pgp-zimlet]# git checkout 2.3.3
+    [root@myzimbra pgp-zimlet]# git checkout <latest version here>
     [root@myzimbra pgp-zimlet]# chmod +rx install-dev.sh
     [root@myzimbra pgp-zimlet]# ./install-dev.sh
     [root@myzimbra pgp-zimlet]# su zimbra
