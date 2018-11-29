@@ -1,9 +1,9 @@
 Get a copy of the source and run build.sh:
 
       [root@myzimbra ~]# rm -Rf /opt/zimbra/zimlets-deployed/_dev/tk_barrydegraaff_zimbra_openpgp/
-      [root@myzimbra ~]# yum install -y git 
-      [root@myzimbra ~]# apt-get -y install git
-      [root@myzimbra ~]# cd ~
+      [root@myzimbra ~]# yum install -y git zip
+      [root@myzimbra ~]# apt-get -y install git zip
+      [root@myzimbra ~]# cd ~ 
       [root@myzimbra ~]# rm pgp-zimlet -Rf
       [root@myzimbra ~]# git clone https://github.com/Zimbra-Community/pgp-zimlet
       [root@myzimbra ~]# cd pgp-zimlet
